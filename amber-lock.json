@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "plugins": {
+    "kevinswiber/panes.rex": {
+      "commit": "a5a728dcd3244a1ea8ea831bbcbceec5b05c4218"
+    }
+  }
+}
